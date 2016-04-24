@@ -6,7 +6,7 @@
 
 ラテン語の勉強会の記録です。
 
-* [初級ラテン語リーディング](http://connpass.com/series/372/)
+* [初級ラテン語リーディング](https://github.com/7shi/study/wiki/latin_reading)
 
 【注】 正確さは保証できません。
 
